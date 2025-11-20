@@ -1,0 +1,10 @@
+.metadata/
+.recommenders/
+*.launch
+
+bin/
+*.class
+
+# 기타 시스템 파일
+.DS_Store
+Thumbs.db
